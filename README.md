@@ -46,5 +46,5 @@ I like knowing how things work underneath, so some of these repos rebuild the cl
 
 | Project | What it does |
 | :-- | :-- |
-| [**Wildfire analytics**](https://github.com/Dada-Tech/wildfire-analytics-dashboard) | Canadian wildfire data, from Mage pipelines to BigQuery and dbt to a [live dashboard](https://lookerstudio.google.com/reporting/0ab14a2a-c5bc-4737-86a3-3e65f73ee9f9), on Terraform-built infrastructure |
+| [**Wildfire analytics**](https://github.com/Dada-Tech/wildfire-analytics-dashboard) | An orchestrated pipeline that pulls in public wildfire data on a daily schedule, cleans and models it, and feeds an interactive dashboard of active fires across Canada and past seasons in Alberta |
 | [**NYC taxi ingestion**](https://github.com/Dada-Tech/nyc-pipeline-ingestion) | A Dockerized pipeline that cleans CSV and Parquet trip data and loads it into PostgreSQL in batches |
