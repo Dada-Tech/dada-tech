@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" width="100%" alt="David Dada, Data Scientist and Full-Stack Developer"/>
+  <img src="./assets/banner.png" width="100%" alt="David Dada, Data Scientist and Data Engineer"/>
 </p>
 
 <p align="center">
@@ -8,23 +8,23 @@
 
 ### About me
 
-I solve real-world problems with data, and I build the software that puts the answers in people's hands: models, the pipelines that feed them, and the apps on top.
+I'm a data scientist and data engineer. I build models that answer real-world questions, and the pipelines that keep them fed with clean, current data.
 
 I like knowing how things work underneath, so some of these repos rebuild the classics from scratch, like [gradient descent](https://github.com/Dada-Tech/gradient-descent-from-scratch) and [decision trees](https://github.com/Dada-Tech/decision-tree-from-scratch).
 
 ### Skills
 
-**Machine learning**
+**Data science & machine learning**
 
 <img src="./assets/skills-ml.svg" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV"/>
 
-<sub>Also: Hugging Face Transformers · WhisperX · NLTK · pandas · NumPy</sub>
+<sub>Also: pandas · NumPy · SciPy · Seaborn · Hugging Face Transformers · NLTK · WhisperX</sub>
 
 **Data engineering**
 
 <img src="./assets/skills-data.svg" alt="PostgreSQL, Google Cloud, Docker, Terraform"/>
 
-<sub>Also: BigQuery · dbt · Mage · SQLAlchemy · Looker Studio</sub>
+<sub>Also: SQL · ETL pipelines · BigQuery · dbt · Mage · SQLAlchemy · Looker Studio</sub>
 
 **Full-stack development**
 
@@ -34,10 +34,17 @@ I like knowing how things work underneath, so some of these repos rebuild the cl
 
 ### Selected work
 
+**Data science**
+
 | Project | What it does |
 | :-- | :-- |
-| [**Multimodal video trimming**](https://github.com/Dada-Tech/multimodal-video-trimming) | Smart trimming for educational videos, using PyTorch, Transformers and WhisperX |
-| [**Wildfire analytics**](https://github.com/Dada-Tech/wildfire-analytics-dashboard) | Canadian wildfire data, from daily ingestion to BigQuery to a [live dashboard](https://lookerstudio.google.com/reporting/0ab14a2a-c5bc-4737-86a3-3e65f73ee9f9) |
-| [**Movie review sentiment**](https://github.com/Dada-Tech/movie-review-sentiment-analysis) | A Naive Bayes classifier written from scratch, served with Flask and Docker |
-| [**mining-defender**](https://github.com/Dada-Tech/mining-defender) | Catches hidden crypto-miners on macOS, even ones that go quiet when you look |
-| [**Casiono**](https://github.com/Dada-Tech/Casiono) | A roulette simulator that shows how betting strategies really hold up. [Play it live](https://dada-tech.github.io/Casiono/) |
+| [**Multimodal video trimming**](https://github.com/Dada-Tech/multimodal-video-trimming) | Trims educational videos by scoring speech and visuals together, using PyTorch, Transformers and WhisperX |
+| [**Customer churn prediction**](https://github.com/Dada-Tech/customer-churn-random-forest) | Predicts which telecom customers will leave, with a tuned random forest compared against Salesforce Einstein Discovery. Extended from a team project |
+| [**Movie review sentiment**](https://github.com/Dada-Tech/movie-review-sentiment-analysis) | A Naive Bayes classifier written from scratch, served as a Flask app in Docker |
+
+**Data engineering**
+
+| Project | What it does |
+| :-- | :-- |
+| [**Wildfire analytics**](https://github.com/Dada-Tech/wildfire-analytics-dashboard) | Canadian wildfire data, from Mage pipelines to BigQuery and dbt to a [live dashboard](https://lookerstudio.google.com/reporting/0ab14a2a-c5bc-4737-86a3-3e65f73ee9f9), on Terraform-built infrastructure |
+| [**NYC taxi ingestion**](https://github.com/Dada-Tech/nyc-pipeline-ingestion) | A Dockerized pipeline that cleans CSV and Parquet trip data and loads it into PostgreSQL in batches |
