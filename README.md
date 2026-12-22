@@ -14,7 +14,7 @@ I like knowing how things work underneath, so some of these repos rebuild the cl
 
 ### Skills
 
-**Data science & machine learning**
+**Data science & Machine learning**
 
 <img src="./assets/skills-ml.svg" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV"/>
 
